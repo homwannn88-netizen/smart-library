@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library | ห้องสมุดออนไลน์</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">📚 Smart Library</a>
+    <nav>
+      <a href="#home">หน้าแรก</a>
+      <a href="#books">หนังสือ</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">ONLINE LIBRARY</span>
+      <h1>เปิดโลกแห่งการเรียนรู้<br>ได้ทุกที่ ทุกเวลา</h1>
+      <p>ค้นหาหนังสือที่คุณชอบ และเริ่มต้นการเรียนรู้ไปกับเรา</p>
+      <a href="#books" class="main-btn">ค้นหาหนังสือ →</a>
+    </div>
+    <div class="hero-icon">📚</div>
+  </section>
+
+  <main id="books">
+    <section class="book-section">
+      <h2>📖 หนังสือทั้งหมด</h2>
+      <p>เลือกหนังสือที่คุณสนใจได้เลย</p>
+      <input type="text" id="searchInput" placeholder="ค้นหาชื่อหนังสือ...">
+
+      <div class="categories">
+        <button class="filter active" data-category="ทั้งหมด">ทั้งหมด</button>
+        <button class="filter" data-category="เทคโนโลยี">เทคโนโลยี</button>
+        <button class="filter" data-category="วิทยาศาสตร์">วิทยาศาสตร์</button>
+        <button class="filter" data-category="ภาษา">ภาษา</button>
+        <button class="filter" data-category="ทั่วไป">ทั่วไป</button>
+      </div>
+
+      <div id="bookList" class="book-grid"></div>
+    </section>
+
+    <section class="borrow-section">
+      <h2>📋 รายการหนังสือที่ยืม</h2>
+      <div id="borrowList"></div>
+    </section>
+  </main>
+
+  <section class="about" id="about">
+    <h2>เกี่ยวกับ Smart Library</h2>
+    <p>เว็บไซต์ห้องสมุดออนไลน์สำหรับค้นหาหนังสือและเรียนรู้ผ่านระบบอินเทอร์เน็ต</p>
+    <p>จัดทำโดยนักเรียนระดับ ปวช.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Smart Library | Student Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
